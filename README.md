@@ -1,4 +1,3 @@
-<img width="1290" height="932" alt="image" src="https://github.com/user-attachments/assets/f356f5b3-2c9e-4b39-a9aa-684703e0c364" /><img width="1290" height="932" alt="image" src="https://github.com/user-attachments/assets/cbf1e726-d7dd-406e-bad6-df51b314f172" />
 # k.music
 
 Десктопный музыкальный плеер для Windows. Работает в РФ без VPN, без рекламы и платных подписок. Сделан в одиночку для тех, кто хочет просто запустить музыку на ПК и не возиться с ограничениями.
